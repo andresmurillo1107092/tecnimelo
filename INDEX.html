@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECNIMELO</title>
+    <link rel="icon" href="img/TECNIMELO200PX (6).png" type="image/x-icon">
+    <meta name="keywords" content="Tecnologia, computadoras, repuestos, servicios, reparacion"/>
+    <meta name="description" content="TECNIMELO es una empresa especializada en servicios tecnológicos y reparación de computadoras"/>
+    <meta name="author" content="TECNIMELO" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar">
+            
+            <a href="index.html" class="brand">
+                <img src="img/TECNIMELO200PX (6).png" alt="Logo de TECNIMELO" class="logo">
+                <span class="company-name">TECNIMELO</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="productos.html" class="nav-link">Productos</a></li>
+                <li><a href="#footer" class="nav-link">Contáctenos</a></li>
+                <li>
+                    <a href="#" class="nav-link cart-btn">
+                        <span>🛒</span> Carrito
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main style="padding: 20px; max-width: 1200px; margin: 0 auto;">
+        
+        <section class="banner-container">
+            <div class="carousel">
+                
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1350&q=80" alt="PC Gamer Setup">
+                    <div class="slide-content">
+                        <span class="tag">NUEVA ERA</span>
+                        <h2>CORRE SIN LÍMITES</h2>
+                        <p>Equipos de alto rendimiento con refrigeración líquida y gráficos RTX de última generación.</p>
+                        <a href="#" class="btn-cyber">VER EQUIPOS</a>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=1350&q=80" alt="Laptop Gamer">
+                    <div class="slide-content">
+                        <span class="tag">PORTABILIDAD ULTRA</span>
+                        <h2>PODER EN MOVIMIENTO</h2>
+                        <p>Pantallas de 360Hz y procesadores híbridos para destruir a la competencia donde sea.</p>
+                        <a href="#" class="btn-cyber">EXPLORAR LAPTOPS</a>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1350&q=80" alt="Perifericos Gamer">
+                    <div class="slide-content">
+                        <span class="tag">HARDWARE PREMIUM</span>
+                        <h2>FORJA TU ARSENAL</h2>
+                        <p>Teclados mecánicos, ratones ópticos de alta precisión y componentes RGB personalizables.</p>
+                        <a href="#" class="btn-cyber">VER COMPONENTES</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="nav-btn prev-btn" id="prevBtn">&lt;</button>
+            <button class="nav-btn next-btn" id="nextBtn">&gt;</button>
+
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <div class="section-title">
+                <span class="cyber-glitch">01 // CLASIFICACIÓN</span>
+                <h2>SELECCIONA TU ARSENAL</h2>
+            </div>
+
+            <div class="grid-categories">
+                
+                <div class="card-cyber" onclick="abrirCatalogo('computadoras')">
+                    <div class="card-glare"></div>
+                    <div class="card-img-box">
+                        <img src="https://media.istockphoto.com/id/906347962/es/foto/port%C3%A1til-para-juegos-con-el-rat%C3%B3n-conectado-y-auriculares.jpg?s=1024x1024&w=is&k=20&c=oFjjAyztI3k3s6Y7ApxepbuEJdqVULpzV1cCC3Px5mU=" alt="Computadoras">
+                    </div>
+                    <div class="card-info">
+                        <h3>EQUIPOS COMPLETOS</h3>
+                        <p>Monstruos de batalla armados y listos para streaming y juego competitivo a +240 FPS.</p>
+                        <span class="card-link">ENTRAR AL ENLACE //</span>
+                    </div>
+                </div>
+
+                <div class="card-cyber" onclick="abrirCatalogo('accesorios')">
+                    <div class="card-glare"></div>
+                    <div class="card-img-box">
+                        <img src="https://media.istockphoto.com/id/1170073824/photo/gamer-work-space-concept-top-view-a-gaming-gear-mouse-keyboard-joystick-headset-mobile.jpg?s=1024x1024&w=is&k=20&c=GZFww9gwHm26f9wtUAv175fQf0HqygcPjn-_mXZtJjw=" alt="Accesorios">
+                    </div>
+                    <div class="card-info">
+                        <h3>ACCESORIOS Y HARDWARE</h3>
+                        <p>Componentes mecánicos, periféricos ópticos y hardware para repotenciar tu rig actual.</p>
+                        <span class="card-link" style="--color-neon: var(--neon-magenta)">ENTRAR AL ENLACE //</span>
+                    </div>
+                </div>
+
+                <div class="card-cyber" onclick="abrirCatalogo('servicio')">
+                    <div class="card-glare"></div>
+                    <div class="card-img-box">
+                        <img src="https://cdn.pixabay.com/photo/2020/01/04/01/51/technology-4739550_1280.jpg" alt="Servicio Técnico">
+                    </div>
+                    <div class="card-info">
+                        <h3>LABORATORIO TÉCNICO</h3>
+                        <p>Mantenimiento preventivo, cambio de pasta térmica y diagnóstico especializado de hardware.</p>
+                        <span class="card-link" style="--color-neon: #00ff66">ENTRAR AL ENLACE //</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="main-footer">
+        <div class="footer-content">
+            <div class="contact-info">
+                <h3>CONTÁCTANOS</h3>
+                <p><strong>Dirección:</strong> Calle 123 #45-67, Ciudad, País</p>
+                <p><strong>Teléfono:</strong> +57 123 456 7890</p>
+                <p><strong>Email:</strong>  
+                    <a href="mailto:info@tecnimelo.com">info@tecnimelo.com</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+<script src="script.js"></script>
+</body>
+</html>
